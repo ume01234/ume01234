@@ -7,7 +7,7 @@ With a background in AI, data analysis, and software development, I focus on bri
 
 ## ✔︎ Technical Stack
 
-[![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ume01234&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&title_color=722F37&text_color=5A2633&bg_color=FFF8F8&border_color=8B3A4A&hide_border=false)](https://github.com/ume01234)
+[![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ume01234&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&title_color=FFFFFF&text_color=FFFFFF&bg_color=8B3A4A&border_color=722F37&hide_border=false)](https://github.com/ume01234)
 
 ---
 
