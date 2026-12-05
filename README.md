@@ -7,7 +7,7 @@ With a background in AI, data analysis, and software development, I focus on bri
 
 ## ✔︎ Technical Stack
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ume01234&layout=compact)](https://github.com/ume01234/github-readme-stats)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=ume01234)](https://github.com/stats-organization/github-stats-extended)
 
 ---
 
